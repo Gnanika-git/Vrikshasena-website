@@ -1,7 +1,4 @@
 
-  # VRIKSHASENA NGO Website
-
-  This is a code bundle for VRIKSHASENA NGO Website. The original project is available at https://www.figma.com/design/MdPChkvd7fBFcVLfft7Dkm/VRIKSHASENA-NGO-Website.
 
   ## Running the code
 
